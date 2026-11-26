@@ -26,3 +26,7 @@ void Grille::geneAleat(){
             grid_[valeur_x][valeur_y].setVal(4);
         }
     }
+
+int Grille::getValGrille(int coo_x,int coo_y) const{
+    return grid_[coo_x][coo_y].getVal();
+}
